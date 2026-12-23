@@ -4,8 +4,6 @@
     that:
       - puppet_puppetserver_report_purge_maxdays is number
       - puppet_puppetserver_report_purge_maxdays > 0
-  when: puppet_puppetserver_report_purge_maxdays
-
 
 - name: Ensure cron exists for stale report purging
   ansible.builtin.cron:
